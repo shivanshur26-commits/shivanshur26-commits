@@ -25,15 +25,15 @@ I am seeking a six-month industrial OJT opportunity in robotics R&D, embedded sy
 ## Selected projects
 
 ### University projects
-- **J.A.C.K. — Mini AI Lab Assistant:** Raspberry Pi-based assistant prototype featuring a touchscreen interface, camera integration and offline rule-based interaction; further AI capabilities are in development.
+- [**J.A.C.K. — Mini AI Lab Assistant**](https://github.com/shivanshur26-commits/JACK-Mini-AI-Lab-Assistant): Raspberry Pi-based assistant prototype featuring a touchscreen interface, camera integration and offline rule-based interaction; further AI capabilities are in development.
 - **Maze-Solving Robot:** Autonomous mobile robot exploring sensor-based navigation and wall-following logic.
 - **Wireless Gesture-Controlled Robot:** Handheld motion-sensor input and wireless communication for mobile robot control.
 
 ### Industry internship projects
 - [Otto DIY Biped Robot](https://github.com/shivanshur26-commits/Otto-DIY-Biped-Robot) — servo-driven biped prototype.
 - [Line Follower Robot](https://github.com/shivanshur26-commits/Line-Follower-Robot) — sensor-guided mobile robot.
-- **Multi-Functional Robot** — multiple robot control and navigation modes.
-- **Wi-Fi Controlled Humanoid Robot** — ESP32-based mobile humanoid prototype.
+- [**Multi-Functional Robot**](https://github.com/shivanshur26-commits/Multi-Functional-Robot) — multiple robot control and navigation modes.
+- [**Wi-Fi Controlled Humanoid Robot**](https://github.com/shivanshur26-commits/WIFI-Controlled-Humanoid-Robot) — ESP32-based mobile humanoid prototype.
 - **Computer Vision Robotic Hand** — hand tracking and servo actuation using OpenCV and Arduino.
 
 ### Independent projects
@@ -41,7 +41,7 @@ I am seeking a six-month industrial OJT opportunity in robotics R&D, embedded sy
 - [Human Following Robot](https://github.com/shivanshur26-commits/Human-Following-Robot)
 - Mini Robotic Arm
 - Weather Monitoring System
-- Plant Monitoring Robot
+- [Plant Monitoring / Automatic Watering System](https://github.com/shivanshur26-commits/Automatic-Plant-Watering-System)
 - Bluetooth-Controlled Car
 - [Smart Notice Board](https://github.com/shivanshur26-commits/Smart-Notice-Board) and [Mini Projects](https://github.com/shivanshur26-commits/Mini-Projects)
 
